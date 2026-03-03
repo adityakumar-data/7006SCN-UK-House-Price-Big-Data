@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1772134523699,"sparkVersion":"3.5.1","uid":"OneHotEncoder_446632898d2f","paramMap":{"outputCol":"county_ohe","inputCol":"county_idx"},"defaultParamMap":{"outputCol":"OneHotEncoder_446632898d2f__output","dropLast":true,"handleInvalid":"error"}}

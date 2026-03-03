@@ -1,0 +1,138 @@
+{
+  "timestamp": "2026-03-03T01:31:34.333735",
+  "best_model": "LinearRegression_CV",
+  "validation_sample_comparison_spark": [
+    {
+      "model": "LinearRegression_CV",
+      "rmse": 0.881738205502118,
+      "mae": 0.7175048370714451,
+      "r2": -0.2223764940565529,
+      "mse": 0.7774622630420953,
+      "explained_variance": 0.6235102190051693,
+      "median_ae": 0.6521320143772709
+    },
+    {
+      "model": "GBT_CV",
+      "rmse": 0.9304970360221455,
+      "mae": 0.7558928024346042,
+      "r2": -0.3613056905545138,
+      "mse": 0.865824734045998,
+      "explained_variance": 0.5700034905901104,
+      "median_ae": 0.6929999957432145
+    },
+    {
+      "model": "DecisionTree_CV",
+      "rmse": 0.9342788794735186,
+      "mae": 0.7591172175478801,
+      "r2": -0.37239375829656485,
+      "mse": 0.8728770246302935,
+      "explained_variance": 0.6028490036594356,
+      "median_ae": 0.6931571144641548
+    },
+    {
+      "model": "RandomForest_CV",
+      "rmse": 1.009030664186392,
+      "mae": 0.8035244087100121,
+      "r2": -0.6007901409693976,
+      "mse": 1.0181428812684314,
+      "explained_variance": 0.44699119130476506,
+      "median_ae": 0.7118124199640548
+    },
+    {
+      "model": "BaselineMean",
+      "rmse": 1.039287522083732,
+      "mae": 0.8226748409080239,
+      "r2": -0.6982323045476606,
+      "mse": 1.080118553558944,
+      "explained_variance": 0.4440933476652303,
+      "median_ae": 0.7109945643826503
+    }
+  ],
+  "validation_sample_comparison_with_sklearn": [
+    {
+      "model": "sklearn_Ridge",
+      "rmse": 0.6542024385728824,
+      "mae": 0.5130735612659656,
+      "r2": 0.3520542485768078,
+      "mse": NaN,
+      "explained_variance": NaN,
+      "median_ae": NaN
+    },
+    {
+      "model": "LinearRegression_CV",
+      "rmse": 0.881738205502118,
+      "mae": 0.7175048370714451,
+      "r2": -0.2223764940565529,
+      "mse": 0.7774622630420953,
+      "explained_variance": 0.6235102190051693,
+      "median_ae": 0.6521320143772709
+    },
+    {
+      "model": "GBT_CV",
+      "rmse": 0.9304970360221455,
+      "mae": 0.7558928024346042,
+      "r2": -0.3613056905545138,
+      "mse": 0.865824734045998,
+      "explained_variance": 0.5700034905901104,
+      "median_ae": 0.6929999957432145
+    },
+    {
+      "model": "DecisionTree_CV",
+      "rmse": 0.9342788794735186,
+      "mae": 0.7591172175478801,
+      "r2": -0.37239375829656485,
+      "mse": 0.8728770246302935,
+      "explained_variance": 0.6028490036594356,
+      "median_ae": 0.6931571144641548
+    },
+    {
+      "model": "RandomForest_CV",
+      "rmse": 1.009030664186392,
+      "mae": 0.8035244087100121,
+      "r2": -0.6007901409693976,
+      "mse": 1.0181428812684314,
+      "explained_variance": 0.44699119130476506,
+      "median_ae": 0.7118124199640548
+    },
+    {
+      "model": "BaselineMean",
+      "rmse": 1.039287522083732,
+      "mae": 0.8226748409080239,
+      "r2": -0.6982323045476606,
+      "mse": 1.080118553558944,
+      "explained_variance": 0.4440933476652303,
+      "median_ae": 0.7109945643826503
+    }
+  ],
+  "sklearn_metrics": {
+    "model": "sklearn_Ridge",
+    "rmse": 0.6542024385728824,
+    "mae": 0.5130735612659656,
+    "r2": 0.3520542485768078
+  },
+  "final_validation_metrics": {
+    "model": "FinalModel_VAL",
+    "rmse": 0.8808361647118127,
+    "mae": 0.7164947320429451,
+    "r2": -0.21971168837626398,
+    "mse": 0.7758723490642155,
+    "explained_variance": 0.6196277882088514,
+    "median_ae": 0.655685831839703
+  },
+  "final_test_metrics": {
+    "model": "FinalModel_TEST",
+    "rmse": 0.9162741821739342,
+    "mae": 0.7824504177504792,
+    "r2": -0.47602305619815866,
+    "mse": 0.839558376918512,
+    "explained_variance": 0.7427763089542192,
+    "median_ae": 0.7435465242131585
+  },
+  "data_sizes": {
+    "train_rows": 24155591,
+    "val_rows": 4249298,
+    "test_rows": 2451296,
+    "train_sample_rows": 2000000,
+    "val_sample_rows": 999963
+  }
+}

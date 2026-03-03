@@ -1,0 +1,5 @@
+Metric,Count
+Total Rows,30906560
+Null Postcode,50375
+Null Price,0
+Invalid Price (<=0),0

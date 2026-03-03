@@ -1,0 +1,5 @@
+AI Use Declaration
+
+AI tools were used in a limited way to clarify certain technical concepts and to help organise the project structure.
+
+All data processing, coding, experimentation, model development, evaluation, and analysis were carried out independently by me. The final submission reflects my own understanding and implementation of the project.
